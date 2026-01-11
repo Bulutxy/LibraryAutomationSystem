@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|c:\\users\\bulut\\onedrive\\desktop\\c#\\c#_apps\\form_apps\\k\u00FCt\u00FCphane_otomasyonu\\kutuphane\\kutuphane\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|solutionrelative:kutuphane\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|c:\\users\\bulut\\onedrive\\desktop\\c#\\c#_apps\\form_apps\\k\u00FCt\u00FCphane_otomasyonu\\kutuphane\\kutuphane\\kitapislemleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|solutionrelative:kutuphane\\kitapislemleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|c:\\users\\bulut\\onedrive\\desktop\\c#\\c#_apps\\form_apps\\k\u00FCt\u00FCphane_otomasyonu\\kutuphane\\kutuphane\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|solutionrelative:kutuphane\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|c:\\users\\bulut\\onedrive\\desktop\\c#\\c#_apps\\form_apps\\k\u00FCt\u00FCphane_otomasyonu\\kutuphane\\kutuphane\\uyeislemleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|solutionrelative:kutuphane\\uyeislemleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|c:\\users\\bulut\\onedrive\\desktop\\c#\\c#_apps\\form_apps\\k\u00FCt\u00FCphane_otomasyonu\\kutuphane\\kutuphane\\sifreyenileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|solutionrelative:kutuphane\\sifreyenileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|c:\\users\\bulut\\onedrive\\desktop\\c#\\c#_apps\\form_apps\\k\u00FCt\u00FCphane_otomasyonu\\kutuphane\\kutuphane\\personelislemleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5E9634-2ACF-4982-922D-10EA751644C2}|kutuphane\\kutuphane.csproj|solutionrelative:kutuphane\\personelislemleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\Form1.cs",
+              "RelativeDocumentMoniker": "kutuphane\\Form1.cs",
+              "ToolTip": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\Form1.cs",
+              "RelativeToolTip": "kutuphane\\Form1.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAASwHcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:02:41.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KitapIslemleri.cs",
+              "DocumentMoniker": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\KitapIslemleri.cs",
+              "RelativeDocumentMoniker": "kutuphane\\KitapIslemleri.cs",
+              "ToolTip": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\KitapIslemleri.cs",
+              "RelativeToolTip": "kutuphane\\KitapIslemleri.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAcwNYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:02:00.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\MainForm.cs",
+              "RelativeDocumentMoniker": "kutuphane\\MainForm.cs",
+              "ToolTip": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\MainForm.cs",
+              "RelativeToolTip": "kutuphane\\MainForm.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAASwEcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:01:06.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonelIslemleri.cs",
+              "DocumentMoniker": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\PersonelIslemleri.cs",
+              "RelativeDocumentMoniker": "kutuphane\\PersonelIslemleri.cs",
+              "ToolTip": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\PersonelIslemleri.cs",
+              "RelativeToolTip": "kutuphane\\PersonelIslemleri.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAASwL0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:00:37.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "sifreYenileForm.cs",
+              "DocumentMoniker": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\sifreYenileForm.cs",
+              "RelativeDocumentMoniker": "kutuphane\\sifreYenileForm.cs",
+              "ToolTip": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\sifreYenileForm.cs",
+              "RelativeToolTip": "kutuphane\\sifreYenileForm.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAASwFoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:59:24.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UyeIslemleri.cs",
+              "DocumentMoniker": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\UyeIslemleri.cs",
+              "RelativeDocumentMoniker": "kutuphane\\UyeIslemleri.cs",
+              "ToolTip": "C:\\Users\\bulut\\OneDrive\\Desktop\\C#\\C#_Apps\\Form_APPS\\K\u00FCt\u00FCphane_Otomasyonu\\kutuphane\\kutuphane\\UyeIslemleri.cs",
+              "RelativeToolTip": "kutuphane\\UyeIslemleri.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAcwMcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:51:39.846Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
